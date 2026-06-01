@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 380" fill="none">
+  <!-- Quimigrate.AI hero illustration. Editable in Figma / Illustrator / Inkscape. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0faf4"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#54bd86"/>
+      <stop offset="1" stop-color="#218454"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="14" width="440" height="352" rx="28" fill="url(#bg)"/>
+  <!-- Document card -->
+  <rect x="26" y="120" width="150" height="190" rx="16" fill="#fff" stroke="#bbe8cd" stroke-width="1.5"/>
+  <rect x="46" y="146" width="70" height="9" rx="4.5" fill="#8bd6ac"/>
+  <rect x="46" y="170" width="110" height="7" rx="3.5" fill="#dcf4e6"/>
+  <rect x="46" y="186" width="110" height="7" rx="3.5" fill="#dcf4e6"/>
+  <rect x="46" y="202" width="78" height="7" rx="3.5" fill="#dcf4e6"/>
+  <rect x="46" y="230" width="110" height="7" rx="3.5" fill="#dcf4e6"/>
+  <rect x="46" y="246" width="92" height="7" rx="3.5" fill="#dcf4e6"/>
+  <circle cx="50" cy="284" r="9" fill="#dcf4e6"/>
+  <path d="m46 284 3 3 5-5.5" stroke="#218454" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Chat panel -->
+  <rect x="150" y="54" width="262" height="280" rx="22" fill="#fff" stroke="#bbe8cd" stroke-width="1.5"/>
+  <rect x="150" y="54" width="262" height="46" rx="22" fill="#f0faf4"/>
+  <rect x="150" y="80" width="262" height="20" fill="#f0faf4"/>
+  <circle cx="176" cy="77" r="11" fill="url(#accent)"/>
+  <path d="m171 77 3.4 3.4L181 74" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="196" y="71" width="86" height="8" rx="4" fill="#8bd6ac"/>
+  <rect x="196" y="84" width="54" height="6" rx="3" fill="#dcf4e6"/>
+  <rect x="170" y="120" width="150" height="42" rx="14" fill="#f0faf4"/>
+  <rect x="184" y="133" width="118" height="6" rx="3" fill="#8bd6ac"/>
+  <rect x="184" y="145" width="84" height="6" rx="3" fill="#bbe8cd"/>
+  <rect x="226" y="174" width="166" height="38" rx="14" fill="url(#accent)"/>
+  <rect x="240" y="187" width="120" height="6" rx="3" fill="#ffffff" opacity="0.95"/>
+  <rect x="240" y="198" width="74" height="6" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="170" y="224" width="138" height="42" rx="14" fill="#f0faf4"/>
+  <rect x="184" y="237" width="106" height="6" rx="3" fill="#8bd6ac"/>
+  <rect x="184" y="249" width="68" height="6" rx="3" fill="#bbe8cd"/>
+  <rect x="170" y="288" width="222" height="30" rx="15" fill="#fff" stroke="#bbe8cd" stroke-width="1.5"/>
+  <rect x="184" y="300" width="120" height="6" rx="3" fill="#dcf4e6"/>
+  <circle cx="377" cy="303" r="11" fill="url(#accent)"/>
+  <path d="M373 303h8m0 0-3-3m3 3-3 3" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Checklist chip -->
+  <rect x="338" y="24" width="86" height="58" rx="14" fill="#fff" stroke="#bbe8cd" stroke-width="1.5"/>
+  <circle cx="356" cy="42" r="7" fill="#dcf4e6"/>
+  <path d="m353 42 2.2 2.2 3.4-3.8" stroke="#218454" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="370" y="39" width="42" height="6" rx="3" fill="#bbe8cd"/>
+  <circle cx="356" cy="64" r="7" fill="#dcf4e6"/>
+  <path d="m353 64 2.2 2.2 3.4-3.8" stroke="#218454" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="370" y="61" width="32" height="6" rx="3" fill="#bbe8cd"/>
+</svg>

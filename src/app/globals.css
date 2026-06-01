@@ -1,26 +1,137 @@
 @import "tailwindcss";
 
+/*
+  Quimigrate.AI design tokens.
+  Palette mirrors Quimigrate.com: a vibrant teal-emerald accent, dark
+  charcoal-teal "night" surfaces for the header/hero/footer, and crisp white
+  content cards for an airy feel. Display headings use a serif; body is sans.
+  Adjust the --color-brand-* / --color-night-* values to re-theme everything.
+*/
+@theme {
+  /* Teal-emerald brand accent (matches the live site's green) */
+  --color-brand-50: #ecfdf6;
+  --color-brand-100: #cef9ea;
+  --color-brand-200: #9ff0d7;
+  --color-brand-300: #66e2c1;
+  --color-brand-400: #2fcda7;
+  --color-brand-500: #14b78f;
+  --color-brand-600: #0c9476;
+  --color-brand-700: #0d7561;
+  --color-brand-800: #0f5d4f;
+  --color-brand-900: #104c41;
+  --color-brand-950: #022c26;
+
+  /* Dark "night" surfaces for header / hero / footer */
+  --color-night-950: #050f0d;
+  --color-night-900: #081813;
+  --color-night-850: #0b201a;
+  --color-night-800: #102a22;
+  --color-night-700: #18463a;
+
+  /* Ink scale for copy on light surfaces */
+  --color-ink-900: #0c1f1a;
+  --color-ink-700: #334a42;
+  --color-ink-500: #5b716a;
+
+  --color-cream: #f4faf8;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, "Times New Roman", serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --shadow-soft: 0 1px 2px rgba(8, 24, 19, 0.05),
+    0 12px 32px -12px rgba(8, 24, 19, 0.14);
+  --shadow-card: 0 1px 0 rgba(8, 24, 19, 0.04),
+    0 24px 50px -24px rgba(8, 24, 19, 0.35);
+
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.75rem;
+}
+
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0f1f1a;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Subtle, brand-tinted selection */
+::selection {
+  background: var(--color-brand-200);
+  color: var(--color-brand-900);
+}
+
+/* Reusable utility layers */
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .container-page {
+      padding-inline: 2rem;
+    }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-brand-700);
+  }
+
+  .eyebrow::before {
+    content: "";
+    display: inline-block;
+    width: 1.5rem;
+    height: 2px;
+    border-radius: 9999px;
+    background: linear-gradient(
+      90deg,
+      var(--color-brand-400),
+      var(--color-brand-600)
+    );
+  }
+}
+
+/* Gentle entrance animation, respects reduced-motion */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise {
+  animation: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-rise {
+    animation: none;
+  }
 }
